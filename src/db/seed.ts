@@ -10,11 +10,12 @@ const roleList = [
   { id: 3, name: "customer" },
 ];
 
+// GANTI password di bawah sebelum seed ke database online
 const userList = [
-  { name: "Pemilik MyCake", email: "admin@mycake.com", password: "admin123", roleId: 1 },
-  { name: "Kasir Satu", email: "kasir1@mycake.com", password: "kasir123", roleId: 2 },
-  { name: "Kasir Dua", email: "kasir2@mycake.com", password: "kasir123", roleId: 2 },
-  { name: "Customer Uji", email: "customer@mycake.com", password: "customer123", roleId: 3 },
+  { name: "Pemilik MyCake", email: "admin@mycake.com", password: "Adm!n-Mycake26", roleId: 1 },
+  { name: "Kasir Satu", email: "kasir1@mycake.com", password: "Ksr1-Mycake26", roleId: 2 },
+  { name: "Kasir Dua", email: "kasir2@mycake.com", password: "Ksr2-Mycake26", roleId: 2 },
+  { name: "Customer Uji", email: "customer@mycake.com", password: "Cust-Mycake26", roleId: 3 },
 ];
 
 async function seed() {
